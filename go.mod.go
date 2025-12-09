@@ -1,3 +1,3 @@
 module github.com/Tikhonravova/first_lab
 
-go 1.21.11
+go 1.25.4
