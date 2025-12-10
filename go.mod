@@ -1,3 +1,3 @@
 module github.com/Tikhonravova/first_lab.git
 
-go 1.25.5
+go 1.22.12
